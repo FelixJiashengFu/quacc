@@ -10,6 +10,8 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.7720998.svg)](https://doi.org/10.5281/zenodo.7720998)
 [![NSF OAC-2514141](https://img.shields.io/badge/NSF-OAC--2514141-00599C)](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2514141&HistoricalAwards=false)
 
+<a href="https://github.com/FelixJiashengFu/quacc#start-of-content" title="Open the repository and select Star at the top right"><img src=".github/star.svg" width="182" height="36" alt="Star this fork · quacc"></a>
+
 `quacc` is a flexible platform for computational materials science 💎 and quantum chemistry 🧪 that is built for the automation era 🔥. It is maintained by the [Rosen Research Group](https://rosen.cbe.princeton.edu/) at Princeton University.
 
 - `quacc` makes it possible to easily run pre-made [computational materials science workflows](https://quantum-accelerators.github.io/quacc/user/recipes/recipes_list.html) that can be efficiently dispatched anywhere: locally, HPC, the cloud, or any combination thereof.
